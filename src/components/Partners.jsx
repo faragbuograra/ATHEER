@@ -22,6 +22,46 @@ const PARTNERS = [
     logo: '/PARTNERS/HighTrend.png',
     url: 'https://hightrendte.com',
   },
+  {
+    name: 'Maersk',
+    logo: '/PARTNERS/maersk.jpeg',
+    url: 'https://www.maersk.com/',
+  },
+  {
+    name: 'MSC',
+    logo: '/PARTNERS/msc.jpeg',
+    url: 'https://www.msc.com/',
+  },
+  {
+    name: 'COSCO Shipping',
+    logo: '/PARTNERS/cosco-shipping.jpeg',
+    url: 'https://lines.coscoshipping.com/',
+  },
+  {
+    name: 'APL',
+    logo: '/PARTNERS/apl.jpeg',
+    url: 'https://www.apl.com/',
+  },
+  {
+    name: 'BBC Chartering',
+    logo: '/PARTNERS/bbc-chartering.jpeg',
+    url: 'https://www.bbc-chartering.com/',
+  },
+  {
+    name: 'BIMCO',
+    logo: '/PARTNERS/bimco.jpeg',
+    url: 'https://www.bimco.org/',
+  },
+  {
+    name: 'FIATA',
+    logo: '/PARTNERS/fiata.jpeg',
+    url: 'https://fiata.org/',
+  },
+  {
+    name: 'Libyan Chamber of Shipping',
+    logo: '/PARTNERS/libyan-chamber-of-shipping.jpeg',
+    url: 'https://www.lsc.org.ly/',
+  },
 ];
 
 export default function Partners() {
@@ -57,8 +97,8 @@ export default function Partners() {
             <motion.a
               key={partner.name}
               href={partner.url}
-              target="_blank"
-              rel="noopener noreferrer"
+              target={partner.url ? '_blank' : undefined}
+              rel={partner.url ? 'noopener noreferrer' : undefined}
               initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-40px' }}

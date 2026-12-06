@@ -18,6 +18,14 @@ export const translations = {
     },
     
     featured: {
+      forwarding: {
+        title: 'Forwarding',
+        desc: 'حلول متكاملة وموثوقة لإدارة ونقل الشحنات إلى وجهتها.'
+      },
+      airFreight: {
+        title: 'الشحن الجوي',
+        desc: 'خدمات شحن جوي سريعة وآمنة للبضائع حول العالم.'
+      },
       shippingLinesAgent: {
         title: 'وكيل الخطوط الملاحية',
         desc: 'تقديم خدمات وكالة ملاحية موثوقة للخطوط العالمية.'
@@ -326,6 +334,14 @@ export const translations = {
     },
     
     featured: {
+      forwarding: {
+        title: 'Forwarding',
+        desc: 'Reliable end-to-end solutions for managing and moving cargo to its destination.'
+      },
+      airFreight: {
+        title: 'Air Freight',
+        desc: 'Fast and secure air freight services for cargo worldwide.'
+      },
       shippingLinesAgent: {
         title: 'Shipping Lines Agent',
         desc: 'Providing reliable agency services for global shipping lines.'
@@ -592,8 +608,8 @@ export const translations = {
         send: "Send Message",
       },
       info: {
-        address: "Tripoli, Libya",
-        phone: "+218 21 XXX XXXX",
+        address: "Benghazi, Libya",
+        phone: "+218 92 510 0560",
         email: "info@atheer-shipping.ly",
         hours: "Sun – Thu, 8:00 AM – 5:00 PM",
       },

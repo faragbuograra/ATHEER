@@ -13,6 +13,8 @@ export default function Services() {
   const ChevronIcon = isRtl ? ChevronLeft : ChevronRight;
 
   const items = [
+    { id: 'forwarding',              img: '/forwarding.jpeg',                                       link: '#' },
+    { id: 'airFreight',              img: '/air-freight.jpeg',                                      link: '#' },
     { id: 'shippingLinesAgent',      img: '/aerial-view-container-cargo-ship-sea_335224-735.webp', link: '#' },
     { id: 'oilGasTerminals',         img: '/tanker.jpg.jpeg',                                       link: '#' },
     { id: 'bestPDA',                 img: '/about_04.jpg.jpeg',                                     link: '#' },
