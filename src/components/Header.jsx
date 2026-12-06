@@ -29,7 +29,7 @@ const Header = () => {
       <div className="container mx-auto px-4 flex justify-between items-center">
         {/* Logo */}
         <div className="flex items-center gap-3 cursor-pointer">
-          <img src="/logo.png" alt="Atheer Shipping Logo" className="w-16 h-16 object-contain mb-1 brightness-0 invert drop-shadow-[0_0_30px_rgba(255,255,255,0.15)]" />
+          <img src="/logo.png" alt="Atheer Shipping Logo" className="w-20 h-20 md:w-24 md:h-24 object-contain mb-1 brightness-0 invert drop-shadow-[0_0_30px_rgba(255,255,255,0.15)]" />
           <div className="text-white font-black text-3xl italic tracking-tighter flex flex-col">
             <span>ATHEER</span>
             <span className="text-xl font-normal tracking-wider -mt-1 opacity-80">ATHEER SHIPPING & LOGISTIC SERVICES COMPANY</span>

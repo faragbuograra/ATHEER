@@ -122,7 +122,7 @@ export const translations = {
     },
     about: {
       title: "عن الشركة",
-      description: "شركة أثير للشحن والخدمات اللوجستية هي شركة شحن مستقلة رائدة وذات خبرة عالية مقرها في ليبيا. نحن متخصصون في الخدمات البحرية الشاملة، بما في ذلك وكالة الموانئ، وشحن البضائع، وشحن RORO من إيطاليا وتركيا إلى جميع الموانئ الليبية، ولوجستيات بضائع المشاريع، والعمليات في جميع المحطات التجارية والنفط والغاز الليبية. مع عقود من التواجد في صناعة الشحن في البحر الأبيض المتوسط، أنشأنا سمعة قوية في تقديم خدمة متفوقة وجودة استثنائية. تمتد حلولنا اللوجستية المتكاملة لتشمل التخليص الجمركي، والنقل بالشاحنات، والمستودعات، لخدمة قاعدة عملاء متنوعة محلياً ودولياً."
+      description: "شركة أثير للشحن والخدمات اللوجستية هي شركة بحرية ولوجستية رائدة ومستقلة، يقع مقرها الرئيسي في ليبيا. وبفضل عقود من الخبرة التشغيلية في منطقة البحر الأبيض المتوسط، نقدم حلول شحن شاملة عبر جميع الموانئ التجارية ومحطات النفط والغاز الليبية. تشمل اختصاصاتنا الأساسية خدمات الوكالة الملاحية المتكاملة، والشحن الدولي، ونقل الحاويات، ولوجستيات بضائع المشاريع المتخصصة، بما في ذلك خدمات النقل المباشر بالدحرجة (RoRo) إلى ليبيا من إيطاليا وتركيا والإمارات العربية المتحدة والهند والصين. وإلى جانب العمليات البحرية، نقدم دعماً متكاملاً لسلاسل الإمداد من البداية إلى النهاية، يشمل التخليص الجمركي، والنقل البري، والتخزين. وبفضل سمعتنا في الموثوقية والتميز في الخدمة، تقدم أثير للشحن حلولاً لوجستية مخصصة وعالية الجودة لمجموعة متنوعة من العملاء المحليين والدوليين."
     },
     services: {
       title: "خدماتنا",
@@ -438,7 +438,7 @@ export const translations = {
     },
     about: {
       title: "About Us",
-      description: "ATHEER SHIPPING & LOGISTIC SERVICES COMPANY is a premier and highly experienced independent shipping firm based in Libya. We specialize in comprehensive maritime services, including port agency, freight forwarding, RORO (Roll-On/Roll-Off) shipping to all Libyan ports from Italy and Turkey, project cargo logistics, and operations at all Libyan commercial and oil & gas terminals. With decades of presence in the Mediterranean shipping industry, we have established a strong reputation for delivering superior service and exceptional quality. Our integrated logistics solutions extend to customs clearance, trucking, and warehousing, serving a diverse clientele locally and internationally."
+      description: "Atheer Shipping & Logistic Services Company is a premier, independent maritime and logistics firm headquartered in Libya. Backed by decades of operational experience in the Mediterranean, we provide comprehensive shipping solutions across all Libyan commercial ports and oil & gas terminals. Our core competencies include full port agency, international freight forwarding, container movement, and specialized project cargo logistics—featuring direct Roll-On/Roll-Off (RoRo) services into Libya from Italy, Turkey, the UAE, India, and China. Beyond maritime operations, we offer end-to-end supply chain support, including customs clearance, inland haulage, and warehousing. Renowned for reliability and service excellence, Atheer Shipping delivers tailored, high-quality logistics solutions to a diverse local and international clientele."
     },
     services: {
       title: "Our Services",
