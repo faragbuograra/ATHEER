@@ -97,7 +97,7 @@ const Footer = () => {
               </li>
               <li className="flex items-start gap-3 text-sm text-gray-400">
                 <Phone size={16} className="text-primary-300 mt-0.5 flex-shrink-0" />
-                <span>{t.contact.info.phone}</span>
+                <span dir="ltr" className="inline-block text-left">{t.contact.info.phone}</span>
               </li>
               <li className="flex items-start gap-3 text-sm">
                 <Mail size={16} className="text-primary-300 mt-0.5 flex-shrink-0" />
