@@ -21,7 +21,7 @@ const About = () => {
     ) : part);
 
   return (
-    <section id="about" className="py-20 bg-gray-50 flex items-center">
+    <section id="about" className="py-20 bg-gray-50 flex items-center overflow-hidden">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           
