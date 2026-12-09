@@ -21,6 +21,7 @@ const Header = () => {
     { label: t.nav.services, href: '#services' },
     { label: t.nav.ports, href: '#ports' },
     { label: t.nav.partners, href: '#partners' },
+    { label: t.nav.bunkerPrices, href: 'https://shipandbunker.com/prices', external: true },
     { label: t.nav.contact, href: '#contact' }
   ];
 
@@ -39,7 +40,13 @@ const Header = () => {
         {/* Desktop Nav */}
         <nav className="hidden lg:flex items-center space-x-6 text-white text-sm font-semibold p-8">
           {navLinks.map((link, idx) => (
-            <a key={idx} href={link.href} className="hover:text-blue-300 transition-colors">
+            <a
+              key={idx}
+              href={link.href}
+              target={link.external ? '_blank' : undefined}
+              rel={link.external ? 'noopener noreferrer' : undefined}
+              className="hover:text-blue-300 transition-colors"
+            >
               {link.label}
             </a>
           ))}
@@ -63,7 +70,14 @@ const Header = () => {
         <div className="lg:hidden absolute top-full left-0 w-full bg-primary-900 border-t border-primary-700">
           <div className="flex flex-col text-white text-sm font-semibold">
             {navLinks.map((link, idx) => (
-              <a key={idx} href={link.href} className="p-4 border-b border-primary-700 hover:bg-primary-800" onClick={() => setMobileMenuOpen(false)}>
+              <a
+                key={idx}
+                href={link.href}
+                target={link.external ? '_blank' : undefined}
+                rel={link.external ? 'noopener noreferrer' : undefined}
+                className="p-4 border-b border-primary-700 hover:bg-primary-800"
+                onClick={() => setMobileMenuOpen(false)}
+              >
                 {link.label}
               </a>
             ))}

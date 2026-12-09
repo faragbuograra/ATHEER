@@ -13,7 +13,7 @@ const PARTNERS = [
     url: 'https://agencies.it/en/',
   },
   {
-    name: 'Asian Logistics',
+    name: 'Global Network & Alliances',
     logo: '/PARTNERS/ala.png',
     url: 'https://asianlogistics.net/en/',
   },

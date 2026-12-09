@@ -24,9 +24,11 @@ export default function Services() {
     { id: 'importExportDoc',         img: '/import-clearance-SUWWV2cJ.jpg.jpeg',                   link: '#' },
     { id: 'customsBrokerage',        img: '/WhatsApp Image 2026-05-21 at 12.36.37 PM.jpeg ',                                            link: '#' },
     { id: 'projectCargoD2D',         img: '/1.jpg.jpeg',        link: '#' },
-    { id: 'procurementLogistics',    img: '/WhatsApp Image 2026-05-21 at 12.36.54 PM.jpeg',        link: '#' },
+    { id: 'procurementLogistics',    img: '/seismic-explorations-documentation.jpeg',              link: '#' },
     { id: 'refrigeratedLogistics',   img: '/WhatsApp Image 2026-05-21 at 12.37.09 PM.jpeg',        link: '#' },
     { id: 'hazardousMaterialHandling',img: '/WhatsApp Image 2026-05-21 at 12.37.27 PM.jpeg',       link: '#' },
+    { id: 'shipchandlersServices',   img: '/shipchandlers-services.png',                            link: '#' },
+    { id: 'transitTransportAfrica',  img: '/transit-transport-africa.png',                          link: '#' },
     { id: 'heavyCargoTransportation',img: '/WSC_11.jpg.jpeg',                                      link: '#' },
     { id: 'lclConsolidation',        img: '/Best-Practices-in-Air-Freight-Logistic-3.jpg.jpeg',    link: '#' },
   ];

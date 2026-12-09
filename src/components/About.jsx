@@ -3,7 +3,22 @@ import { useLanguage } from '../context/LanguageContext';
 import { motion } from 'framer-motion';
 
 const About = () => {
-  const { t, language } = useLanguage();
+  const { t, lang } = useLanguage();
+
+  const highlightedPhrases = lang === 'ar'
+    ? ['شركة أثير للشحن والخدمات اللوجستية', 'أثير للشحن']
+    : ['Atheer Shipping & Logistic Services Company', 'Atheer Shipping'];
+
+  const highlightPattern = new RegExp(
+    `(${highlightedPhrases.map((phrase) => phrase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`,
+    'g'
+  );
+
+  const formattedDescription = t.about.description
+    .split(highlightPattern)
+    .map((part, index) => highlightedPhrases.includes(part) ? (
+      <span key={index} className="text-[#5B9BD5] font-semibold">{part}</span>
+    ) : part);
 
   return (
     <section id="about" className="py-20 bg-gray-50 flex items-center">
@@ -12,11 +27,11 @@ const About = () => {
           
           {/* Text Content */}
           <motion.div 
-            initial={{ opacity: 0, x: language === 'ar' ? 50 : -50 }}
+            initial={{ opacity: 0, x: lang === 'ar' ? 50 : -50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.6 }}
-            className={`order-2 ${language === 'ar' ? 'lg:order-1' : 'lg:order-1'}`}
+            className={`order-2 ${lang === 'ar' ? 'lg:order-1' : 'lg:order-1'}`}
           >
             <div className="flex items-center gap-4 mb-6">
               <div className="h-1 w-12 bg-primary-300"></div>
@@ -26,7 +41,7 @@ const About = () => {
             </div>
             
             <p className="text-lg text-gray-700 leading-relaxed mb-8">
-              {t.about.description}
+              {formattedDescription}
             </p>
 
             <motion.div 
@@ -45,11 +60,11 @@ const About = () => {
 
           {/* Image/Visual Content */}
           <motion.div
-            initial={{ opacity: 0, x: language === 'ar' ? -50 : 50 }}
+            initial={{ opacity: 0, x: lang === 'ar' ? -50 : 50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className={`order-1 ${language === 'ar' ? 'lg:order-2' : 'lg:order-2'} relative`}
+            className={`order-1 ${lang === 'ar' ? 'lg:order-2' : 'lg:order-2'} relative`}
           >
             <div className="relative h-[400px] md:h-[500px] w-full border-4 border-white shadow-2xl overflow-hidden flex items-center justify-center">
                 <img 

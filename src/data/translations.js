@@ -10,6 +10,7 @@ export const translations = {
       services: "خدماتنا",
       ports: "الموانئ الليبية",
       partners: "شركاؤنا",
+      bunkerPrices: "أسعار الوقود البحري",
       contact: "اتصل بنا",
     },
     partners: {
@@ -63,16 +64,24 @@ export const translations = {
         desc: 'نقل البضائع الضخمة للمشاريع بكفاءة.'
       },
       procurementLogistics: {
-        title: 'اللوجستيات والمشتريات',
-        desc: 'إدارة سلاسل التوريد وتأمين المواد بفعالية.'
+        title: 'توثيق عمليات الاستكشاف الزلزالي',
+        desc: 'تنسيق احترافي ودعم متكامل للمستندات الخاصة بعمليات وشحنات الاستكشاف الزلزالي.'
       },
       refrigeratedLogistics: {
-        title: 'اللوجستيات المبردة',
-        desc: 'نقل للحفاظ على سلاسل التبريد والتحكم بدرجات الحرارة.'
+        title: 'مشاريع البضائع غير المعبأة',
+        desc: 'تخطيط ومناولة متخصصة لبضائع المشاريع الضخمة وغير المعبأة في حاويات.'
       },
       hazardousMaterialHandling: {
-        title: 'التعامل مع المواد الخطرة',
-        desc: 'نقل آمن ومتوافق مع المعايير للمواد الخطرة.'
+        title: 'نقل السيارات حول العالم',
+        desc: 'خدمات موثوقة لنقل السيارات عالمياً عبر شبكات بحرية ولوجستية متكاملة.'
+      },
+      shipchandlersServices: {
+        title: 'خدمات تموين السفن',
+        desc: 'توفير المؤن والمعدات والخدمات الأساسية للسفن في الموانئ بسرعة وكفاءة.'
+      },
+      transitTransportAfrica: {
+        title: 'النقل العابر ومستندات الشحن إلى أفريقيا',
+        desc: 'حلول متكاملة للنقل العابر ومستندات الشحن تربط الموانئ الليبية بالوجهات الأفريقية.'
       },
       heavyCargoTransportation: {
         title: 'نقل البضائع الثقيلة',
@@ -292,9 +301,9 @@ export const translations = {
         send: "إرسال الرسالة",
       },
       info: {
-        address: "طرابلس، ليبيا",
-        phone: "+218 21 XXX XXXX",
-        email: "info@atheer-shipping.ly",
+        address: "بنغازي، ليبيا",
+        phone: "+218 92 510 0560",
+        email: "info@asalibship.com",
         hours: "الأحد – الخميس، 8:00 ص – 5:00 م",
       },
       departments: "أقسامنا",
@@ -326,6 +335,7 @@ export const translations = {
       services: "Our Services",
       ports: "Libyan Ports",
       partners: "Partners",
+      bunkerPrices: "Bunker Prices",
       contact: "Contact Us",
     },
     partners: {
@@ -379,16 +389,24 @@ export const translations = {
         desc: 'Efficient door-to-door transportation for oversized project cargo.'
       },
       procurementLogistics: {
-        title: 'Procurement Logistics',
-        desc: 'Effective supply chain management and material sourcing.'
+        title: 'Seismic Explorations Documentation',
+        desc: 'Professional coordination and documentation support for seismic exploration operations and cargo.'
       },
       refrigeratedLogistics: {
-        title: 'Refrigerated Logistics',
-        desc: 'Temperature-controlled transport preserving cold chains.'
+        title: 'Breakbulk Project',
+        desc: 'Specialized planning and handling for oversized and non-containerized project cargo.'
       },
       hazardousMaterialHandling: {
-        title: 'Hazardous Material Handling',
-        desc: 'Safe and compliant transport for hazardous materials.'
+        title: 'Worldwide Car Transport',
+        desc: 'Reliable worldwide vehicle transport through established maritime and logistics networks.'
+      },
+      shipchandlersServices: {
+        title: 'Shipchandlers Services',
+        desc: 'Timely supply of provisions, equipment, and essential services to vessels in port.'
+      },
+      transitTransportAfrica: {
+        title: 'Transit Transport & Cargo Documentations to Africa',
+        desc: 'Integrated transit transport and cargo documentation solutions connecting Libyan ports with African destinations.'
       },
       heavyCargoTransportation: {
         title: 'Heavy Cargo Transportation',
@@ -610,7 +628,7 @@ export const translations = {
       info: {
         address: "Benghazi, Libya",
         phone: "+218 92 510 0560",
-        email: "info@atheer-shipping.ly",
+        email: "info@asalibship.com",
         hours: "Sun – Thu, 8:00 AM – 5:00 PM",
       },
       departments: "Our Departments",
