@@ -4,62 +4,62 @@ import { useLanguage } from '../context/LanguageContext';
 const PARTNERS = [
   {
     name: 'Midline Investment',
-    logo: '/PARTNERS/midline.png',
+    logo: '/PARTNERS/midline.webp',
     url: 'https://midline-investment.com/',
   },
   {
     name: 'Agencies Shipping Line & Broker',
-    logo: '/PARTNERS/agencies.png',
+    logo: '/PARTNERS/agencies.webp',
     url: 'https://agencies.it/en/',
   },
   {
     name: 'Global Network & Alliances',
-    logo: '/PARTNERS/ala.png',
+    logo: '/PARTNERS/ala.webp',
     url: 'https://asianlogistics.net/en/',
   },
   {
     name: 'High Trend Trading & Engineering Services',
-    logo: '/PARTNERS/HighTrend.png',
+    logo: '/PARTNERS/HighTrend.webp',
     url: 'https://hightrendte.com',
   },
   {
     name: 'Maersk',
-    logo: '/PARTNERS/maersk.jpeg',
+    logo: '/PARTNERS/maersk.webp',
     url: 'https://www.maersk.com/',
   },
   {
     name: 'MSC',
-    logo: '/PARTNERS/msc.jpeg',
+    logo: '/PARTNERS/msc.webp',
     url: 'https://www.msc.com/',
   },
   {
     name: 'COSCO Shipping',
-    logo: '/PARTNERS/cosco-shipping.jpeg',
+    logo: '/PARTNERS/cosco-shipping.webp',
     url: 'https://lines.coscoshipping.com/',
   },
   {
     name: 'APL',
-    logo: '/PARTNERS/apl.jpeg',
+    logo: '/PARTNERS/apl.webp',
     url: 'https://www.apl.com/',
   },
   {
     name: 'BBC Chartering',
-    logo: '/PARTNERS/bbc-chartering.jpeg',
+    logo: '/PARTNERS/bbc-chartering.webp',
     url: 'https://www.bbc-chartering.com/',
   },
   {
     name: 'BIMCO',
-    logo: '/PARTNERS/bimco.jpeg',
+    logo: '/PARTNERS/bimco.webp',
     url: 'https://www.bimco.org/',
   },
   {
     name: 'FIATA',
-    logo: '/PARTNERS/fiata.jpeg',
+    logo: '/PARTNERS/fiata.webp',
     url: 'https://fiata.org/',
   },
   {
     name: 'Libyan Chamber of Shipping',
-    logo: '/PARTNERS/libyan-chamber-of-shipping.jpeg',
+    logo: '/PARTNERS/libyan-chamber-of-shipping.webp',
     url: 'https://www.lsc.org.ly/',
   },
 ];

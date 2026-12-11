@@ -299,6 +299,8 @@ export const translations = {
         message: "الرسالة",
         messagePlaceholder: "اكتب رسالتك هنا...",
         send: "إرسال الرسالة",
+        sent: "تم إرسال رسالتك بنجاح، سنتواصل معك قريباً.",
+        error: "تعذّر الإرسال، حاول مرة أخرى أو راسلنا على info@asalibship.com",
       },
       info: {
         address: "بنغازي، ليبيا",
@@ -624,6 +626,8 @@ export const translations = {
         message: "Message",
         messagePlaceholder: "Write your message here...",
         send: "Send Message",
+        sent: "Your message was sent. We will get back to you soon.",
+        error: "Could not send. Please try again or email info@asalibship.com",
       },
       info: {
         address: "Benghazi, Libya",

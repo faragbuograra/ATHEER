@@ -10,15 +10,25 @@ const Contact = () => {
 
   const handleChange = (e) => setForm({ ...form, [e.target.name]: e.target.value });
 
-  const handleSubmit = (e) => {
+  const [status, setStatus] = useState(''); // '' | 'sending' | 'sent' | 'error'
+
+  // mailto: did nothing for visitors without a mail app, so post to FormSubmit instead
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    const subject = encodeURIComponent(form.subject || 'Inquiry from website');
-    const body = encodeURIComponent(
-      `Name: ${form.name}\nEmail: ${form.email}\n\n${form.message}`
-    );
-    const a = document.createElement('a');
-    a.href = `mailto:info@asalibship.com?subject=${subject}&body=${body}`;
-    a.click();
+    setStatus('sending');
+    try {
+      const res = await fetch('https://formsubmit.co/ajax/info@asalibship.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ ...form, _subject: form.subject || 'Inquiry from website' }),
+      });
+      const data = await res.json();
+      if (!res.ok || String(data.success) !== 'true') throw new Error(data.message);
+      setStatus('sent');
+      setForm({ name: '', email: '', subject: '', message: '' });
+    } catch {
+      setStatus('error');
+    }
   };
 
   const infoItems = [
@@ -108,6 +118,7 @@ const Contact = () => {
                   </label>
                   <input
                     name="name"
+                    required
                     type="text"
                     placeholder={c.form.namePlaceholder}
                     value={form.name}
@@ -121,6 +132,7 @@ const Contact = () => {
                   </label>
                   <input
                     name="email"
+                    required
                     type="email"
                     placeholder={c.form.emailPlaceholder}
                     value={form.email}
@@ -150,6 +162,7 @@ const Contact = () => {
                 </label>
                 <textarea
                   name="message"
+                  required
                   rows={5}
                   placeholder={c.form.messagePlaceholder}
                   value={form.message}
@@ -160,11 +173,14 @@ const Contact = () => {
 
               <button
                 type="submit"
-                className="mt-2 inline-flex items-center justify-center gap-3 bg-primary-900 hover:bg-primary-300 text-white font-bold py-4 px-8 rounded-lg uppercase tracking-wider text-sm transition-colors duration-300 shadow-md hover:shadow-xl"
+                disabled={status === 'sending'}
+                className="disabled:opacity-60 mt-2 inline-flex items-center justify-center gap-3 bg-primary-900 hover:bg-primary-300 text-white font-bold py-4 px-8 rounded-lg uppercase tracking-wider text-sm transition-colors duration-300 shadow-md hover:shadow-xl"
               >
                 <Send size={18} />
                 {c.form.send}
               </button>
+              {status === 'sent' && <p role="status" className="text-sm text-green-600">{c.form.sent}</p>}
+              {status === 'error' && <p role="alert" className="text-sm text-red-600">{c.form.error}</p>}
             </form>
           </motion.div>
 

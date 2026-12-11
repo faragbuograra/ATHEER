@@ -13,10 +13,11 @@ const Footer = lazy(() => import('./components/Footer'));
 
 function App() {
   const [ready, setReady] = useState(false);
+  const [heroReady, setHeroReady] = useState(false);
 
   return (
     <>
-      {!ready && <LoadingScreen onComplete={() => setReady(true)} />}
+      {!ready && <LoadingScreen done={heroReady} onComplete={() => setReady(true)} />}
       <div
         className="font-sans"
         style={{
@@ -25,7 +26,7 @@ function App() {
         }}
       >
         <Header />
-        <Hero />
+        <Hero onReady={() => setHeroReady(true)} />
         <Suspense fallback={null}>
           <About />
           <Services />

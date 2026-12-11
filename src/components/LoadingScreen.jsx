@@ -1,26 +1,16 @@
 import { useEffect, useState, useRef } from 'react';
 import { Anchor } from 'lucide-react';
 
-export default function LoadingScreen({ onComplete }) {
+export default function LoadingScreen({ done, onComplete }) {
   const [progress, setProgress] = useState(0);
   const [exiting, setExiting] = useState(false);
-  const countRef = useRef(0);
+  const [logoLoaded, setLogoLoaded] = useState(false);
   const doneRef = useRef(false);
   const startRef = useRef(Date.now());
 
-  const TOTAL = 2;
-
-  function onAssetLoaded() {
-    countRef.current += 1;
-    setProgress(Math.round((countRef.current / TOTAL) * 100));
-    if (countRef.current >= TOTAL && !doneRef.current) {
-      doneRef.current = true;
-      const wait = Math.max(0, 500 - (Date.now() - startRef.current));
-      setTimeout(triggerExit, wait);
-    }
-  }
-
   function triggerExit() {
+    if (doneRef.current) return;
+    doneRef.current = true;
     setProgress(100);
     setTimeout(() => {
       setExiting(true);
@@ -30,24 +20,20 @@ export default function LoadingScreen({ onComplete }) {
 
   useEffect(() => {
     const img = new Image();
-    img.onload = img.onerror = onAssetLoaded;
+    img.onload = img.onerror = () => setLogoLoaded(true);
     img.src = '/logo.png';
 
-    const vid = document.createElement('video');
-    vid.preload = 'metadata';
-    vid.oncanplay = vid.onerror = onAssetLoaded;
-    vid.src = '/WhatsApp Video 2026-05-31 at 7.45.02 PM.mp4';
-    vid.load();
-
-    const fallback = setTimeout(() => {
-      if (!doneRef.current) {
-        doneRef.current = true;
-        triggerExit();
-      }
-    }, 1000);
-
+    // shortcut: if the connection stalls, show the page anyway after 20s; raise it if real visitors hit it
+    const fallback = setTimeout(triggerExit, 20000);
     return () => clearTimeout(fallback);
   }, []);
+
+  // `done` = the hero video can play
+  useEffect(() => {
+    if (!done || !logoLoaded) return;
+    const t = setTimeout(triggerExit, Math.max(0, 500 - (Date.now() - startRef.current)));
+    return () => clearTimeout(t);
+  }, [done, logoLoaded]);
 
   return (
     <div

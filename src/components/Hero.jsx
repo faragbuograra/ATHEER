@@ -1,10 +1,10 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
 
-const Hero = () => {
+const Hero = ({ onReady }) => {
   const { t } = useLanguage();
   return (
-    <div className="relative h-screen w-full bg-transparent flex items-center justify-center overflow-hidden" id="home">
+    <div className="relative h-screen w-full bg-[#002654] flex items-center justify-center overflow-hidden" id="home">
       {/* Background Video */}
       <video
         className="absolute inset-0 w-full h-full object-cover object-[65%_center] md:object-center"
@@ -13,8 +13,9 @@ const Hero = () => {
         loop
         muted
         playsInline
-        preload="none"
-        poster="/logo.png"
+        preload="auto"
+        onCanPlay={onReady}
+        onError={onReady}
       />
       
    

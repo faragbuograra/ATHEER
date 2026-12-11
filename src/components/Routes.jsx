@@ -31,7 +31,7 @@ const Routes = () => {
             {/* Left — port photo, taller */}
             <div className="lg:col-span-2 relative overflow-hidden min-h-[320px] lg:min-h-[480px]">
               <img
-                src="/0000.png"
+                src="/0000.webp"
                 alt="Libyan Port"
                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
                 loading="lazy"
@@ -53,7 +53,7 @@ const Routes = () => {
                 </h3>
                 <div className="rounded-2xl overflow-hidden shadow-xl border border-white/10">
                   <img
-                    src="/ports.png"
+                    src="/ports.webp"
                     alt="Libyan Ports Map"
                     className="w-full h-auto object-contain transition-transform duration-700 hover:scale-105"
                     loading="lazy"
