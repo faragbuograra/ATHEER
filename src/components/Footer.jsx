@@ -30,7 +30,7 @@ const Footer = () => {
               <img
                 src="/logo.png"
                 alt="Atheer Shipping & Logistic Services Company Logo"
-                className="h-20 w-20 sm:h-24 sm:w-24 flex-shrink-0 object-contain"
+                className="h-20 w-20 sm:h-24 sm:w-24 flex-shrink-0 object-contain brightness-0 invert drop-shadow-[0_0_30px_rgba(255,255,255,0.15)]"
               />
               <span className="max-w-[190px] text-sm sm:text-base font-black leading-snug tracking-wide text-white uppercase">
                 ATHEER SHIPPING &amp; LOGISTIC SERVICES COMPANY
