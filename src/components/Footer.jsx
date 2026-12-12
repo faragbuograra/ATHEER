@@ -1,5 +1,5 @@
 import React from 'react';
-import { Linkedin, Mail, MapPin, Phone, Anchor } from 'lucide-react';
+import { Mail, MapPin, Phone } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
 const Footer = () => {
@@ -26,23 +26,21 @@ const Footer = () => {
 
           {/* Brand */}
           <div className="lg:col-span-1">
-            <div className="flex items-center gap-3 mb-6">
-              <Anchor className="w-8 h-8 text-primary-300" />
-              <div className="flex flex-col leading-none">
-                <span className="font-black text-2xl tracking-tight">ATHEER</span>
-                <span className="text-[10px] font-medium tracking-widest text-primary-300 uppercase mt-0.5">Shipping & Logistics</span>
-              </div>
+            <div className="flex items-center gap-4 mb-6">
+              <img
+                src="/logo.png"
+                alt="Atheer Shipping & Logistic Services Company Logo"
+                className="h-20 w-20 sm:h-24 sm:w-24 flex-shrink-0 object-contain"
+              />
+              <span className="max-w-[190px] text-sm sm:text-base font-black leading-snug tracking-wide text-white uppercase">
+                ATHEER SHIPPING &amp; LOGISTIC SERVICES COMPANY
+              </span>
             </div>
             <p className="text-sm text-gray-400 leading-relaxed mb-6">
               {t.isRtl
                 ? 'شركة شحن رائدة في ليبيا متخصصة في الخدمات البحرية والحلول اللوجستية المتكاملة.'
                 : 'A premier shipping firm in Libya specializing in comprehensive maritime services and integrated logistics solutions.'}
             </p>
-            <div className="flex gap-3">
-              <a href="#" className="w-9 h-9 rounded-lg bg-white/10 hover:bg-primary-300 flex items-center justify-center transition-colors duration-300">
-                <Linkedin size={16} />
-              </a>
-            </div>
           </div>
 
           {/* Quick Links */}
