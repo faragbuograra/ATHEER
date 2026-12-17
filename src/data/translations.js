@@ -9,12 +9,12 @@ export const translations = {
       about: "عن الشركة",
       services: "خدماتنا",
       ports: "الموانئ الليبية",
-      partners: "شركاؤنا",
+      partners: "الشبكة العالمية والتحالفات",
       bunkerPrices: "أسعار الوقود البحري",
       contact: "اتصل بنا",
     },
     partners: {
-      title: "شركاؤنا",
+      title: "الشبكة العالمية والتحالفات",
       subtitle: "نفخر بشراكاتنا مع شركات رائدة عالمياً في مجال الشحن واللوجستيات.",
     },
     
@@ -336,12 +336,12 @@ export const translations = {
       about: "About Us",
       services: "Our Services",
       ports: "Libyan Ports",
-      partners: "Partners",
+      partners: "Global Network & Alliances",
       bunkerPrices: "Bunker Prices",
       contact: "Contact Us",
     },
     partners: {
-      title: "Our Partners",
+      title: "Global Network & Alliances",
       subtitle: "We are proud to work alongside leading global companies in shipping and logistics.",
     },
     

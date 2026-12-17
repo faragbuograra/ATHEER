@@ -79,10 +79,10 @@ export default function Services() {
                   style={{ clipPath: 'polygon(0 0, 100% 0, 100% calc(100% - 40px), calc(100% - 40px) 100%, 40px 100%, 0 calc(100% - 40px))' }}
                 >
                   <img
+                    loading="lazy" // before src, or some browsers download it immediately
                     src={item.img}
                     alt={t.featured[item.id].title}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                    loading="lazy"
                   />
                 </div>
               </a>

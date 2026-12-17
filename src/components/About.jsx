@@ -67,7 +67,8 @@ const About = () => {
             className={`order-1 ${lang === 'ar' ? 'lg:order-2' : 'lg:order-2'} relative`}
           >
             <div className="relative h-[400px] md:h-[500px] w-full border-4 border-white shadow-2xl overflow-hidden flex items-center justify-center">
-                <img 
+                <img
+                  loading="lazy" // before src, or some browsers download it immediately
                   src="/aerial-view-container-cargo-ship-sea_335224-735.webp" 
                   alt="Atheer Shipping Operations" 
                   className="w-full h-full object-cover transition-transform duration-700 hover:scale-110"

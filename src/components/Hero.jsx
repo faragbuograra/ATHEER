@@ -1,21 +1,20 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
 
-const Hero = ({ onReady }) => {
+const Hero = () => {
   const { t } = useLanguage();
   return (
     <div className="relative h-screen w-full bg-[#002654] flex items-center justify-center overflow-hidden" id="home">
       {/* Background Video */}
       <video
         className="absolute inset-0 w-full h-full object-cover object-[65%_center] md:object-center"
-        src="/WhatsApp Video 2026-05-31 at 7.45.02 PM.mp4"
+        src="/hero.mp4"
         autoPlay
         loop
         muted
         playsInline
         preload="auto"
-        onCanPlay={onReady}
-        onError={onReady}
+        poster="/hero.webp"
       />
       
    
@@ -24,7 +23,7 @@ const Hero = ({ onReady }) => {
         
         <div className="flex flex-col items-center md:flex-1 md:items-start text-center md:text-left text-white md:mt-0">
            <div className="flex justify-center md:flex-1 md:justify-end md:mt-12 opacity-95 drop-shadow-2xl">
-          <img src="/logo.png" alt="Atheer Shipping Logo" className="w-[clamp(140px,48vw,205px)] md:w-[400px] md:max-w-none lg:w-[450px] object-contain brightness-0 invert drop-shadow-[0_0_25px_rgba(255,255,255,0.3)]" fetchpriority="high" />
+          <img src="/logo.webp" alt="Atheer Shipping Logo" className="w-[clamp(140px,48vw,205px)] md:w-[400px] md:max-w-none lg:w-[450px] object-contain brightness-0 invert drop-shadow-[0_0_25px_rgba(255,255,255,0.3)]" fetchpriority="high" />
         </div>
         </div>
 

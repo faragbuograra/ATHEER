@@ -1,46 +1,38 @@
 import { useEffect, useState, useRef } from 'react';
 import { Anchor } from 'lucide-react';
 
-export default function LoadingScreen({ done, onComplete }) {
+export default function LoadingScreen({ onComplete }) {
   const [progress, setProgress] = useState(0);
   const [exiting, setExiting] = useState(false);
-  const [logoLoaded, setLogoLoaded] = useState(false);
   const doneRef = useRef(false);
-  const startRef = useRef(Date.now());
 
   function triggerExit() {
     if (doneRef.current) return;
     doneRef.current = true;
     setProgress(100);
-    setTimeout(() => {
-      setExiting(true);
-      setTimeout(onComplete, 700);
-    }, 300);
+    setExiting(true);
+    setTimeout(onComplete, 400);
   }
 
+  // Wait only for the logo and the hero's first frame; the video itself starts over it when it arrives
   useEffect(() => {
-    const img = new Image();
-    img.onload = img.onerror = () => setLogoLoaded(true);
-    img.src = '/logo.png';
+    const load = (src) => new Promise((resolve) => {
+      const img = new Image();
+      img.onload = img.onerror = resolve;
+      img.src = src;
+    });
+    Promise.all(['/logo.webp', '/hero.webp'].map(load)).then(triggerExit);
 
-    // shortcut: if the connection stalls, show the page anyway after 20s; raise it if real visitors hit it
-    const fallback = setTimeout(triggerExit, 20000);
+    const fallback = setTimeout(triggerExit, 5000);
     return () => clearTimeout(fallback);
   }, []);
-
-  // `done` = the hero video can play
-  useEffect(() => {
-    if (!done || !logoLoaded) return;
-    const t = setTimeout(triggerExit, Math.max(0, 500 - (Date.now() - startRef.current)));
-    return () => clearTimeout(t);
-  }, [done, logoLoaded]);
 
   return (
     <div
       className="fixed inset-0 z-[9999] flex flex-col items-center justify-center overflow-hidden"
       style={{
         backgroundColor: '#002654',
-        transition: 'opacity 0.7s ease, transform 0.7s ease',
+        transition: 'opacity 0.4s ease, transform 0.4s ease',
         opacity: exiting ? 0 : 1,
         transform: exiting ? 'translateY(-28px)' : 'translateY(0)',
         pointerEvents: exiting ? 'none' : 'auto',
@@ -72,7 +64,7 @@ export default function LoadingScreen({ done, onComplete }) {
         <div className="relative mb-6">
           <div className="loading-logo-glow absolute inset-0 rounded-full blur-3xl bg-[#00adef]" />
           <img
-            src="/logo.png"
+            src="/logo.webp"
             alt="ATHEER"
             className="relative w-44 md:w-56"
             style={{

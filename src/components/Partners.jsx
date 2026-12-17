@@ -13,7 +13,7 @@ const PARTNERS = [
     url: 'https://agencies.it/en/',
   },
   {
-    name: 'Global Network & Alliances',
+    name: 'Asian Logistics Agencies',
     logo: '/PARTNERS/ala.webp',
     url: 'https://asianlogistics.net/en/',
   },
@@ -109,10 +109,10 @@ export default function Partners() {
               {/* Logo */}
               <div className="flex items-center justify-center w-full h-24 mb-4">
                 <img
+                  loading="lazy" // before src, or some browsers download it immediately
                   src={partner.logo}
                   alt={partner.name}
                   className="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
-                  loading="lazy"
                 />
               </div>
 

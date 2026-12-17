@@ -31,10 +31,10 @@ const Routes = () => {
             {/* Left — port photo, taller */}
             <div className="lg:col-span-2 relative overflow-hidden min-h-[320px] lg:min-h-[480px]">
               <img
+                loading="lazy" // before src, or some browsers download it immediately
                 src="/0000.webp"
                 alt="Libyan Port"
                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-                loading="lazy"
               />
               {/* gradient fade into right panel */}
               <div className="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-primary-900/60 hidden lg:block" />
@@ -53,10 +53,10 @@ const Routes = () => {
                 </h3>
                 <div className="rounded-2xl overflow-hidden shadow-xl border border-white/10">
                   <img
+                    loading="lazy" // before src, or some browsers download it immediately
                     src="/ports.webp"
                     alt="Libyan Ports Map"
                     className="w-full h-auto object-contain transition-transform duration-700 hover:scale-105"
-                    loading="lazy"
                   />
                 </div>
               </div>

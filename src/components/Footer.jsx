@@ -28,7 +28,7 @@ const Footer = () => {
           <div className="lg:col-span-1">
             <div className="flex items-center gap-4 mb-6">
               <img
-                src="/logo.png"
+                src="/logo.webp"
                 alt="Atheer Shipping & Logistic Services Company Logo"
                 className="h-20 w-20 sm:h-24 sm:w-24 flex-shrink-0 object-contain brightness-0 invert drop-shadow-[0_0_30px_rgba(255,255,255,0.15)]"
               />
@@ -109,7 +109,7 @@ const Footer = () => {
         </div>
 
         {/* Bottom bar */}
-        <div className="flex flex-col md:flex-row justify-between items-center gap-4 pt-8 border-t border-white/10 text-xs text-gray-500">
+        <div className="flex flex-col md:flex-row justify-between items-center gap-4 pt-8 border-t border-white/10 text-xs text-gray-400">
           <p>{t.footer.rights}</p>
          
         </div>

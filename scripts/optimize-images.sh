@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.."
 MAX=1600
 Q=80
 
-find public -type f \( -iname '*.png' -o -iname '*.jpg' -o -iname '*.jpeg' \) ! -name 'logo*.png' -print0 |
+find public -type f \( -iname '*.png' -o -iname '*.jpg' -o -iname '*.jpeg' \) ! -name 'logo*.png' ! -name 'favicon.png' -print0 |
 while IFS= read -r -d '' f; do
   out="${f%.*}"; out="${out%.jpg}.webp"   # "a.jpg.jpeg" -> "a.webp"
   if [ -e "$out" ]; then echo "skip $f: $out already exists"; continue; fi
